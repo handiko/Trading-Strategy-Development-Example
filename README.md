@@ -376,3 +376,7 @@ MQL5 Codes included in this article:
 ---
 
 Next Section (part 5): [Trading Strategy Improvement](https://github.com/handiko/Improvement-to-an-existing-strategy/blob/main/README.md)
+
+---
+
+Back to [Index](https://github.com/handiko/handiko/blob/master/README.md)
