@@ -379,4 +379,4 @@ Next Section (part 5): [Trading Strategy Improvement](https://handiko.github.io/
 
 ---
 
-Back to [Index](https://github.com/handiko/handiko/blob/master/README.md)
+Back to [Index](https://github.com/handiko/handiko/blob/master/Index.md)
